@@ -1,0 +1,12 @@
+{
+  "name": "procedural-room-furniture",
+  "version": "0.1.0",
+  "description": "Asset-free Three.js primitives for a sofa, armchair, coffee table, and pouf.",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "exports": "./index.mjs",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "three": "0.182.0" }
+}
